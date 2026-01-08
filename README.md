@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AgroBiz Simulator - Feasibility Calculator
 
 **Developer**: Firmansyah  
@@ -63,3 +64,6 @@ Download file `.apk` terbaru di menu [Releases](https://github.com/username/repo
 
 ---
 *Submitted for Digital Agro Systems Task - End of Semester Project.*
+=======
+# AgroBiz-Simulator-Factory-Feasibility-Calculator
+>>>>>>> e9512603d52ecdc618daa511dd441eb4c9fee73f
